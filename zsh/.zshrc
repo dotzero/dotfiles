@@ -20,7 +20,7 @@ ZSH_CUSTOM=$HOME/.0/zsh
 HIST_STAMPS="yyyy-mm-dd"
 
 zstyle ':omz:update' mode disabled
-plugins=(brew composer cp extract github gitignore golang history httpie kubectl z poetry)
+plugins=(brew composer cp extract gh gitignore golang history httpie kubectl z poetry)
 source $ZSH/oh-my-zsh.sh
 
 fpath+=($ZSH_CUSTOM/pure)

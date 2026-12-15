@@ -19,6 +19,7 @@ alias rsyncmove="rsync --partial --progress --append --rsh=ssh -r -h --remove-se
 alias rmds="find . -name '.DS_Store' -depth -exec rm -v {} \;" # rm .DS_Store files
 alias rmdot="dot_clean -m " # rm ._ files
 alias dos2unix="perl -pi -e 's/\r\n/\n/g'"
+alias unquarantine="/usr/bin/xattr -dr com.apple.quarantine"
 
 # Networking
 alias ip="dig +short myip.opendns.com @resolver1.opendns.com"

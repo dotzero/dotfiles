@@ -2,7 +2,7 @@
 [misc]
 only = ["brew_cask", "brew_formula", "git_repos", "shell"]
 cleanup = true
-skip_notify = true
+notify_end = "never"
 
 [brew]
 greedy_cask = true
